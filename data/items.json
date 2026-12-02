@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
     {
       "slug": "quad9-dns",
@@ -143,10 +143,10 @@
       "slug": "openai-dots",
       "co": "OpenAI",
       "name": "Dots",
-      "what": "ChatGPT's new agent feature, unveiled at DevDay. OpenAI says it is still talking to regulators about Europe.",
+      "what": "ChatGPT's always-on agents, unveiled at DevDay. Personal accounts in Europe got them about two months after the US. OpenAI never said which rule held them back.",
       "launched": "2026-09-29",
-      "arrived": null,
-      "status": "missing",
+      "arrived": "2026-12-02",
+      "status": "late",
       "regions": [
         "EU",
         "UK",
@@ -156,6 +156,10 @@
       "cite": "inferred",
       "src": [
         [
+          "OpenAI",
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        ],
+        [
           "Tutkit",
           "https://www.tutkit.com/en/news/898-chatgpt-dots-europe-pro-accounts"
         ],
@@ -164,7 +168,7 @@
           "https://datanorth.ai/nl/nieuws/chatgpt-dots-berichten-imessage-rcs"
         ]
       ],
-      "impact": "OpenAI launched dots, always-on ChatGPT agents with their own cloud computer and browser, on 29 September 2026. Its release notes excluded Pro users in the EEA, Switzerland and the UK, without giving a reason. Business Premium workspaces can use dots in all supported regions, including Europe. At OpenAI's Berlin event on 28 October, Romain Huet said dots should become more widely available in Europe \"in a few weeks\", pending talks with regulators, according to The Decoder. As of 12 November no European rollout for personal accounts has been reported.",
+      "impact": "OpenAI launched dots, always-on ChatGPT agents with their own cloud computer and browser, on 29 September 2026. Its release notes excluded Pro users in the EEA, Switzerland and the UK, without giving a reason. Business Premium workspaces can use dots in all supported regions, including Europe. At OpenAI's Berlin event on 28 October, Romain Huet said dots should become more widely available in Europe \"in a few weeks\", pending talks with regulators, according to The Decoder. On 2 December 2026 OpenAI extended dots to the EEA, the UK and Switzerland, alongside a worldwide rollout to Plus subscribers. OpenAI did not say what had held up the European launch.",
       "impact_src": [
         [
           "MIXED",
