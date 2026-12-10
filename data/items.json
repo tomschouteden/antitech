@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "slug": "cloudflare-1-1-1-1",
+      "co": "Cloudflare",
+      "name": "1.1.1.1 DNS",
+      "what": "Cloudflare's free public DNS resolver, built for speed and privacy. Cloudflare is switching it off for users in Belgium on 2 January rather than obey a court order to block pirate sports sites.",
+      "launched": "2018-04-01",
+      "arrived": null,
+      "removed": "2027-01-02",
+      "status": "removed",
+      "regions": [
+        "EU"
+      ],
+      "rule": "Belgian anti-piracy court order",
+      "cite": "stated",
+      "src": [
+        [
+          "Cloudflare",
+          "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+        ],
+        [
+          "Securities.io",
+          "https://www.securities.io/cloudflare-to-end-1-1-1-1-service-in-belgium-as-court-fines-loom/"
+        ]
+      ],
+      "impact": "In March 2025 the French-speaking Commercial Court of Brussels, at the request of DAZN and The 12th Player, ordered Cloudflare, Google and Cisco to block allegedly infringing sites through their public DNS resolvers, with penalties of €100,000 per day of non-compliance. The order was issued without Cloudflare being heard, and Cloudflare learned of it in April 2025. Cloudflare has appealed, but says penalties would start before the appeal is heard, so \"removing 1.1.1.1 from Belgium is our only viable option\". From 2 January 2027, 1.1.1.1 returns an error for users whose IP address is located in Belgium; Cloudflare's WARP and Zero Trust services keep working. It follows Quad9's exit from France over a similar order.",
+      "impact_src": [
+        [
+          "dev48",
+          "https://dev48.org/en/articles/cloudflares-forced-withdrawal-of-1111-from-belgium"
+        ],
+        [
+          "Quad9 leaves France (antitech.eu)",
+          "https://www.antitech.eu/item/quad9-dns"
+        ]
+      ]
+    },
     {
       "slug": "quad9-dns",
       "co": "Quad9",
