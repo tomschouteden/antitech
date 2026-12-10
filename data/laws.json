@@ -172,7 +172,7 @@
   },
   "Belgian anti-piracy court order": {
     "full": "Copyright blocking order by the French-speaking Commercial Court of Brussels (2025)",
-    "summary": "Copyright law across the EU lets rights holders ask courts to order intermediaries, whose services are used to infringe, to help stop the infringement. In Belgium, sports rights holders have used this to get blocking orders against intermediaries, including public DNS resolvers run by companies outside Belgium. The order behind this entry was issued in March 2025 by the French-speaking Commercial Court of Brussels without the DNS providers being heard, and it carries penalties of €100,000 per day. Cloudflare has not named the specific Belgian legal provision the court relied on, and the court order has not been published.",
+    "summary": "Copyright law across the EU lets rights holders ask courts to order intermediaries, whose services are used to infringe, to help stop the infringement. In Belgium, sports rights holders have used this to get blocking orders against intermediaries, including public DNS resolvers run by companies outside Belgium. The order behind this entry was issued in March 2025 by the French-speaking Commercial Court of Brussels without the DNS providers being heard, and it carries penalties of €100,000 per day. Cloudflare's announcement does not name the Belgian legal provision the court relied on or link to the order.",
     "links": [
       [
         "Cloudflare: why 1.1.1.1 is leaving Belgium",
