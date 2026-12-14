@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "items": [
     {
       "slug": "cloudflare-1-1-1-1",
@@ -146,10 +146,10 @@
       "slug": "meta-muse",
       "co": "Meta",
       "name": "Muse",
-      "what": "Meta's AI agent that does tasks for you across apps and WhatsApp. Launched in the US, then Canada, Japan and Singapore.",
+      "what": "Meta's AI agent that does tasks for you across apps and WhatsApp. Launched in the US in September 2026 and reached the EU on 7 December, about three months later.",
       "launched": "2026-09-08",
-      "arrived": null,
-      "status": "missing",
+      "arrived": "2026-12-07",
+      "status": "late",
       "regions": [
         "EU",
         "UK",
@@ -159,6 +159,14 @@
       "cite": "inferred",
       "src": [
         [
+          "Mobile World Live",
+          "https://www.mobileworldlive.com/meta/meta-lands-muse-ai-agent-in-europe/"
+        ],
+        [
+          "9to5Mac",
+          "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
+        ],
+        [
           "schieb.de",
           "https://www.schieb.de/meta-ai-muse-der-ki-agent-der-fuer-dich-arbeitet-nur-nicht-in-europa"
         ],
@@ -167,7 +175,7 @@
           "https://www.notebookcheck.com/Meta-Muse-kommt-aufs-iPad-nach-Deutschland-aber-weiterhin-nicht.1419095.0.html"
         ]
       ],
-      "impact": "Meta launched Muse, its AI agent that carries out tasks such as sending emails, booking travel and shopping, in the US on 8 September 2026. It reached Canada on 18 September and Singapore in late October. Users in Germany and the rest of Europe see a message that the service is not available in their country, and the block is tied to the account rather than the IP address. Meta has not explained the exclusion or given a European timeline. The link to regulation comes from press reporting, which points to the GDPR rules on profiling and automated decisions and to the AI Act's transparency obligations.",
+      "impact": "Meta launched Muse, its AI agent that carries out tasks such as sending emails, booking travel and shopping, in the US on 8 September 2026. It reached Canada, Japan and Singapore, while users in Germany and the rest of Europe saw a message that the service was not available. Meta never explained the exclusion; press reporting linked it to GDPR rules on profiling and automated decisions and to AI Act transparency obligations. Muse launched for adults in the EU on 7 December 2026, after reaching the UK in November. Reports say Meta informed the European Commission beforehand and that the Commission is discussing with Meta how Muse affects its Digital Markets Act duties. Meta's EU post does not say whether chats train its AI by default, and Muse for Meta's AI glasses has no European date yet.",
       "impact_src": [
         [
           "Social Media Today",
