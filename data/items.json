@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "slug": "openai-skydive",
+      "co": "OpenAI",
+      "name": "Skydive",
+      "what": "ChatGPT controls your Mac by voice: it sees the screen and clicks, types and navigates apps for you. Pro users get it everywhere except Europe. OpenAI hasn't said why.",
+      "launched": "2026-12-14",
+      "arrived": null,
+      "status": "missing",
+      "regions": [
+        "EU",
+        "UK",
+        "CH"
+      ],
+      "rule": "Unstated",
+      "cite": "inferred",
+      "src": [
+        [
+          "OpenAI",
+          "https://openai.com/index/meet-skydive/"
+        ],
+        [
+          "Trending Topics",
+          "https://www.trendingtopics.eu/chatgpt-skydive-mac-voice-control/"
+        ]
+      ],
+      "impact": "OpenAI announced Skydive on 14 December 2026, rolling it out \"to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally\". So business customers on the most expensive plan get it in Europe, but individual Pro subscribers do not. OpenAI gave no reason and no date, saying only that it is \"working to bring it to Pro users in these areas\". It is the same pattern as dots, which launched in September 2026 with the same exclusions and reached Europe in December after what OpenAI described as talks with regulators.",
+      "impact_src": [
+        [
+          "Servola",
+          "https://servola.de/journal/openai-skydive-17x-faster-computer-use-skips-the-eu/"
+        ],
+        [
+          "Dots on antitech.eu",
+          "https://www.antitech.eu/item/openai-dots"
+        ]
+      ]
+    },
     {
       "slug": "cloudflare-1-1-1-1",
       "co": "Cloudflare",
