@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "items": [
     {
       "slug": "openai-skydive",
@@ -294,7 +294,7 @@
       "slug": "tesla-fsd-supervised",
       "co": "Tesla",
       "name": "FSD (Supervised)",
-      "what": "Tesla's driver-assist that steers through city streets. The Netherlands approved it in April 2026, and a few countries followed. The EU-wide vote is still pending.",
+      "what": "Tesla's driver-assist that steers through city streets. The Netherlands approved it in April 2026, and a few countries followed. EU states backed an EU-wide approval on 15 December; the Commission still has to publish it.",
       "launched": "2022-11-24",
       "approx": true,
       "arrived": "2026-04-10",
@@ -314,7 +314,7 @@
           "https://insideevs.com/news/779890/tesla-fsd-europe-approval-2026-netherlands/"
         ]
       ],
-      "impact": "In Europe, driver-assistance features need type approval before they can be used on public roads, so Tesla could not switch on FSD (Supervised) as it did in the US. The Dutch regulator RDW approved it on 10 April 2026 under UN Regulation 171, after months of delays. Other countries then recognised the Dutch approval one by one. By mid-October 2026 nine had done so: the Netherlands, Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia and Slovakia. Tesla has since renamed the feature Tesla Assisted Driving in Europe. An EU-wide vote in the Technical Committee on Motor Vehicles was pushed back from October to December 2026. France and Sweden oppose the speed-offset function, and Germany, France and the UK have not approved it.",
+      "impact": "In Europe, driver-assistance features need type approval before they can be used on public roads, so Tesla could not switch on FSD (Supervised) as it did in the US. The Dutch regulator RDW approved it on 10 April 2026 under UN Regulation 171, after months of delays. Other countries then recognised the Dutch approval one by one. By mid-October 2026 nine had done so: the Netherlands, Lithuania, Estonia, Denmark, Belgium, Slovenia, Czechia, Croatia and Slovakia. Tesla has since renamed the feature Tesla Assisted Driving in Europe. On 15 December 2026 the Technical Committee on Motor Vehicles backed a draft Commission decision letting the Netherlands grant EU-wide type-approval, and a Commission spokesperson said it won a qualified majority. The rollout starts only once the Commission publishes the decision, for which no date has been reported; the approval covers HW4 vehicles and newer. The UK is not covered by the EU decision.",
       "impact_src": [
         [
           "Not a Tesla App",
@@ -323,6 +323,10 @@
         [
           "Not a Tesla App",
           "https://www.notateslaapp.com/news/4749/germany-says-it-is-open-to-tesla-fsd-approval-confirms-eu-wide-vote-in-december"
+        ],
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/eu-vote-approves-tesla-assisted-driving"
         ]
       ]
     },
